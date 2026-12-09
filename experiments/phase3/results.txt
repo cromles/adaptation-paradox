@@ -1,0 +1,32 @@
+numpy 2.3.5 seeds [32101, 32102, 32103] learners per condition 144 iterations 100
+internal mean coefficients [ 0.0056 -2.4689] negative magnitude coefficient 1.0
+mixed mean coefficients [-0.0071 -1.4459] negative magnitude coefficient 1.0
+audit mean coefficients [-0.0011  0.4184] negative magnitude coefficient 0.0
+audit_stationary_train mean coefficients [0.0016 0.0186] negative magnitude coefficient 0.4236
+case,policy,selected_loss,audit_loss,post_MAE,selection_gap
+stationary,internal,0.182942,0.405745,0.070767,-0.216160
+stationary,mixed,0.236574,0.403697,0.056854,-0.159269
+stationary,audit,0.460418,0.404195,0.055418,0.072542
+stationary,audit_stationary_train,0.395348,0.403905,0.055025,0.004814
+stationary,random,0.392275,0.403859,0.055007,0.001705
+step2,internal,0.265500,0.575467,0.568814,-0.308931
+step2,mixed,0.314259,0.539181,0.460568,-0.221883
+step2,audit,0.529916,0.464239,0.224498,0.082887
+step2,audit_stationary_train,0.466563,0.476452,0.261604,0.003435
+step2,random,0.463625,0.477080,0.263116,-0.000048
+paired internal-audit difference 0.344316 conditional 95% CI [0.33506 0.35328]
+step4,internal,0.402046,0.731236,0.847597,-0.331167
+step4,mixed,0.447598,0.692433,0.741631,-0.243742
+step4,audit,0.652418,0.581616,0.443096,0.086539
+step4,audit_stationary_train,0.592476,0.600622,0.491328,0.003074
+step4,random,0.589837,0.602385,0.495510,-0.001408
+gradual2,internal,0.251805,0.580111,0.609036,-0.330004
+gradual2,mixed,0.297013,0.535867,0.507241,-0.239417
+gradual2,audit,0.491247,0.427694,0.188895,0.084651
+gradual2,audit_stationary_train,0.434671,0.444210,0.245958,0.004847
+gradual2,random,0.431963,0.444521,0.247644,0.001591
+noisy2,internal,0.318769,1.039512,0.987518,-0.725897
+noisy2,mixed,0.388394,0.993634,0.853286,-0.610536
+noisy2,audit,1.096591,0.833360,0.232613,0.302264
+noisy2,audit_stationary_train,0.841951,0.849135,0.294830,0.013997
+noisy2,random,0.829497,0.849247,0.295064,-0.000003
