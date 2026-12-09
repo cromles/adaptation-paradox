@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you reference this research note or experiment, please cite this repository."
+title: "The Adaptation Paradox: Selective Feedback and Loss of External Calibration"
+authors:
+  - name: "cromles"
+version: "0.1"
+date-released: "2026-12-09"
+repository-code: "https://github.com/cromles/adaptation-paradox"
+type: software
