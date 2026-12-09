@@ -1,0 +1,61 @@
+NumPy 2.3.5 seeds [61001, 61002, 61003, 61004, 61005] networks per seed 128 agents 8 steps 160 train/audit 4 2 eta 1.5 decay 0.9
+case,policy,mean_MSE,mean_network_RMSE
+common,local,0.227004,0.458200
+common,ring_half,0.213682,0.442032
+common,global,0.208329,0.435268
+common,adaptive_audit,0.209794,0.437707
+common,adaptive_train,0.213007,0.441762
+common,adaptive_peer_audit,0.209547,0.437402
+common,oracle_fixed,0.208329,0.435268
+contrast global 0.001465 [0.001316 0.001613] seed means [0.001514 0.001527 0.001522 0.001302 0.001461]
+mean candidate weights (local, ring-half, global) [[0.2942 0.3311 0.3747]
+ [0.4647 0.3075 0.2277]
+ [0.2962 0.3302 0.3737]]
+local,local,0.227004,0.458200
+local,ring_half,2.463682,1.569070
+local,global,2.458329,1.567362
+local,adaptive_audit,0.227634,0.458753
+local,adaptive_train,0.226766,0.458019
+local,adaptive_peer_audit,2.481390,1.574714
+local,oracle_fixed,0.227004,0.458200
+contrast local 0.000629 [0.000442 0.000826] seed means [0.000946 0.000517 0.000155 0.000809 0.00072 ]
+mean candidate weights (local, ring-half, global) [[9.968e-01 1.500e-03 1.700e-03]
+ [9.986e-01 7.000e-04 7.000e-04]
+ [0.000e+00 4.873e-01 5.127e-01]]
+switching,local,0.278527,0.514601
+switching,ring_half,1.499396,1.223376
+switching,global,1.494043,1.221182
+switching,adaptive_audit,0.292894,0.529041
+switching,adaptive_train,0.284805,0.521209
+switching,adaptive_peer_audit,1.494220,1.221406
+switching,oracle_fixed,0.278527,0.514601
+contrast local 0.014367 [0.014022 0.014722] seed means [0.014555 0.014709 0.013763 0.013945 0.014864]
+mean candidate weights (local, ring-half, global) [[0.8079 0.0897 0.1024]
+ [0.8644 0.0775 0.0581]
+ [0.0501 0.459  0.4909]]
+switch segment 20 40 [0.221714 0.208415 0.203124 0.204792 0.207836 0.20448 ]
+switch segment 40 80 [0.290886 2.467585 2.462274 0.326475 0.309964 2.454421]
+switch segment 80 120 [0.272162 0.198955 0.193566 0.265817 0.268438 0.194026]
+switch segment 120 160 [0.30094  2.477139 2.471749 0.330442 0.314496 2.479084]
+noisy_local,local,0.282578,0.518683
+noisy_local,ring_half,2.484189,1.575595
+noisy_local,global,2.464765,1.569414
+noisy_local,adaptive_audit,0.305495,0.540232
+noisy_local,adaptive_train,0.282790,0.518850
+noisy_local,adaptive_peer_audit,2.520935,1.587236
+noisy_local,oracle_fixed,0.282578,0.518683
+contrast local 0.022918 [0.021646 0.024193] seed means [0.024718 0.021217 0.022056 0.02297  0.023628]
+mean candidate weights (local, ring-half, global) [[9.811e-01 8.000e-03 1.090e-02]
+ [9.984e-01 1.000e-03 6.000e-04]
+ [0.000e+00 4.719e-01 5.281e-01]]
+biased_audit,local,0.317262,0.552407
+biased_audit,ring_half,2.463682,1.569070
+biased_audit,global,2.458329,1.567362
+biased_audit,adaptive_audit,2.430252,1.558611
+biased_audit,adaptive_train,0.317240,0.552393
+biased_audit,adaptive_peer_audit,2.426782,1.557520
+biased_audit,oracle_fixed,0.317262,0.552407
+contrast local 2.112990 [2.109733 2.116106] seed means [2.112203 2.113073 2.112341 2.111952 2.115382]
+mean candidate weights (local, ring-half, global) [[7.800e-03 4.770e-01 5.152e-01]
+ [9.997e-01 1.000e-04 1.000e-04]
+ [9.000e-03 4.768e-01 5.142e-01]]
