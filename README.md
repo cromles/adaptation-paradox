@@ -48,3 +48,27 @@ The selective policy is hard-coded. The experiment does not establish that optim
 ## Research question
 
 When systems can influence the feedback on which their success is evaluated, how can we distinguish genuine adaptation from loss of external calibration?
+
+## Research updates — Phases 2 and 3 (2026-12-09)
+
+The initial experiment above is Phase 1. The additional experiments move from imposed filtering to learned selection and then to a continuously parameterized ranking rule.
+
+| Phase | What is learned? | Main result |
+|---|---|---|
+| 1 | Scalar state estimate, fixed filtering | Selective policy had 3.49x the post-shift MAE of a matched random subset. |
+| 2 | Choice among four predefined policies | 900/900 internal-only learners selected the nearest-observation policy; 0/900 audit-only learners did so. Held-out step-2 MAE: 0.59256 vs 0.12984. |
+| 3 | Two real-valued observation-ranking coefficients, initialized at zero | 144/144 internal-only learners acquired negative magnitude coefficients; 0/144 audit-only learners did so. Held-out step-2 MAE: 0.568814 vs 0.224498. |
+
+- [Phase 2: methodology and findings](experiments/phase2/README.md), [source](experiments/phase2/endogenous_feedback.py), [output](experiments/phase2/results.txt), [summary CSV](experiments/phase2/summary.csv).
+- [Phase 3: methodology and findings](experiments/phase3/README.md), [source](experiments/phase3/learned_gate.py), [output](experiments/phase3/results.txt).
+
+Run the additional experiments from the repository root:
+
+```bash
+python experiments/phase2/endogenous_feedback.py
+python experiments/phase3/learned_gate.py
+```
+
+Phase 2 regenerates its per-learner NPZ locally; the binary archive is not committed. Phase 3 reports aggregate results. Each experiment has been locally rerun and its archived console output reproduced exactly using Python 3.13.5 / NumPy 2.3.5. These are exploratory results, not independent replication. MAE definitions and horizons differ across phases, so absolute errors should only be compared within a phase.
+
+**Counterfinding:** unlike Phases 1 and 2, the internal-only Phase 3 learner is worse than the random control even in stationary testing (0.070767 vs 0.055007). The short-term real performance benefit is not universal. The learned gate is still an experimenter-designed architecture, and the objective explicitly depends on selected observations; no experiment establishes unprompted invention of a feedback channel, general societal behavior, or universal causation. The results motivate testing whether independently evaluated performance and varied environments reduce incentives for selective feedback.
